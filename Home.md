@@ -1,4 +1,5 @@
-Team Members:
+# Welcome to Java-Squad
+### Team Members:
 
 frieda0315 frieda1\
 harbidge mikeharbidge\
