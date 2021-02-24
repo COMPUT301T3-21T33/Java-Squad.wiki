@@ -9,3 +9,7 @@
 * mammon1 - haipei1
 
 Project Part 2 Deliverables
+
+[Object Oriented Analysis](https://github.com/COMPUT301T3-21T33/Java-Squad/wiki/Object-Oriented-Analysis)
+[Product Backlog](https://github.com/COMPUT301T3-21T33/Java-Squad/wiki/Product-Backlog)
+[User Interface Mockups and Storyboard Sequences](https://github.com/COMPUT301T3-21T33/Java-Squad/wiki/User-Interface-Mockup)
