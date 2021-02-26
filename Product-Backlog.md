@@ -46,7 +46,7 @@ As an experimenter or owner, I want to browse questions and replies about an exp
 **QR Codes**
 
 US 03.01.01
-As an experimenter, I want to be able to generate QR codes that I can print for a specific experiment and the trial result (for instance PASS for a binomial trial I subscribed to).
+As an experimenter, I want to be able to generate QR codes that I can print for a specific experiment and the trial result (for instance PASS for a binomial trial I subscribed to). 
 
 US 03.02.01
 As an experimenter, I want to be able scan QR codes to indicate success or failure, or increment counts for trials I subscribed to.
@@ -63,7 +63,7 @@ US 04.02.01
 As an owner or experimenter, I want to edit the contact information in my profile so that the users are able to change their contact information anytime if there are new updates. 
 
 US 04.03.01
-As an owner or experimenter, I want to retrieve and show the profile of a presented username.
+As an owner or experimenter, I want to retrieve and show the profile of a presented username. It will show a list of profiles where experimenters and/or owner can browse and look under their profile. 
 
 **Searching**
 
