@@ -57,10 +57,10 @@ As an experimenter, I want to be able to register an arbitrary bar code (such as
 **User profile**
 
 US 04.01.01
-As an owner or experimenter, I want a profile with a unique username and my contact information.
+As an owner or experimenter, I want a profile with a unique username and my contact information so that there will be a list of usernames that will be generated. The experimenters and/or the owners can find their username and enter without password. 
 
 US 04.02.01
-As an owner or experimenter, I want to edit the contact information in my profile.
+As an owner or experimenter, I want to edit the contact information in my profile so that the users are able to change their contact information anytime if there are new updates. 
 
 US 04.03.01
 As an owner or experimenter, I want to retrieve and show the profile of a presented username.
