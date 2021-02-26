@@ -6,42 +6,42 @@
 **Experiment**
 
 US 01.01.01
-As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials.
+As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials, so that other users can see the details of the experiments and the trails will be able to be added to the experiment.
 
 US 01.02.01
-As an owner, I want to unpublish an experiment.
+As an owner, I want to unpublish an experiment, so all the information about the experiment, including its trials and statistics, will be deleted from the experiment lists.
 
 US 01.03.01
-As an owner, I want to end an experiment. This leaves the results available and public but does not allow new results to be added.
+As an owner, I want to end an experiment, so users are not able to add more results. But results are available on the experiment page for viewing. 
 
 US 01.04.01
-As an owner or experimenter, I want to subscribe to an experiment to participate in it.
+As an owner or experimenter, I want to subscribe to an experiment to participate in it, so that the experimenter or the owner will be able to add trails to the experiment.
 
 US 01.05.01
-As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment.
+As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment. And the trails will be uploaded for the owner for viewing.
 
 US 01.08.01
-As an owner, I want to ignore certain experimenters' results.
+As an owner, I want to ignore certain experimenters' results, so that the results by the experimenters will not be shown in the experiment page.
 
 US 01.09.01
-As an owner or experimenter, I want to observe statistics (quartiles, median, mean, stdev) about a current trials.
+As an owner or experimenter, I want to observe statistics (quartiles, median, mean, stdev) about current trials, so that the experimenters and owner are able to view the results of the experiment.
 
 US 01.06.01
-As an owner or experimenter, I want to see histograms of the results of trials.
+As an owner or experimenter, I want to see histograms of the results of trials, so that the experimenters and owner are able to see the distribution of the experiment data.
 
 US 01.07.01
-As an owner or experimenter, I want to see plots of the results of trials over time.
+As an owner or experimenter, I want to see plots of the results of trials over time, so that the experimenters and owner are able to see the relationship and trend of the experiment data.
 
 **Questions**
 
 US 02.01.01
-As an experimenter, I want to ask a question about an experiment.
+As an experimenter, I want to ask a question about an experiment, so that the question will be posted to the question forum and will be ready to be answered by the owner and other experimenters
 
 US 02.02.01
-As an experimenter or owner, I want to ask to reply to questions about an experiment.
+As an experimenter or owner, I want to ask to reply to questions about an experiment, so that other users will be able to see the answer to the question.
 
 US 02.03.01
-As an experimenter or owner, I want to browse questions and replies about an experiment.
+As an experimenter or owner, I want to browse questions and replies about an experiment, so that the experimenter or the owner will know if his/her question has been asked and if there is a reply to the question.
 
 **QR Codes**
 
