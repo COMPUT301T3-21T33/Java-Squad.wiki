@@ -15,10 +15,10 @@ US 01.03.01
 As an owner, I want to end an experiment, so users are not able to add more results. But results are available on the experiment page for viewing. 
 
 US 01.04.01
-As an owner or experimenter, I want to subscribe to an experiment to participate in it, so that the experimenter or the owner will be able to add trails to the experiment.
+As an owner or experimenter, I want to subscribe to an experiment to participate in it, so that the experimenter or the owner will be able to add trials to the experiment.
 
 US 01.05.01
-As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment. And the trails will be uploaded for the owner for viewing.
+As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment. And the trials will be uploaded for the owner for viewing.
 
 US 01.08.01
 As an owner, I want to ignore certain experimenters' results, so that the results by the experimenters will not be shown in the experiment page.
@@ -68,22 +68,22 @@ As an owner or experimenter, I want to retrieve and show the profile of a presen
 **Searching**
 
 US 05.01.01
-As an experimenter, I want to specify a keyword, and search for all experiments that are available.
+As an experimenter, I want to specify a keyword, and search for all experiments that are available. This will be convenient for the experimenter to easily search experiments that is related keyword. A search bar will be available for the experimenter to search for experiments.  
 
 US 05.02.01
-As an experimenter, I want search results to show each experiment with its description, owner username, and status.
+As an experimenter, I want search results to show each experiment with its description, owner username, and status. This is important for the user to get as much information as possible before entering the experiment if interested to participate. 
 
 **Location**
 
 US 06.01.01
-As an owner, I want to specify a Geo-location is required or not for trials.
+As an owner, I want to specify a Geo-location is required or not for trials. Owner of the experiment can add a warning or add emphasis that Geo-location is required so it is clear for experimenters to be known about it. As some users do not want to share location, this would be good to give them a notice. 
 
 US 06.02.01
-As an experimenter, I want to add Geo-location to experimental trials that need it.
+As an experimenter, I want to add Geo-location to experimental trials that need it, so that the experimenter is able to participate the experiment that requires location.  
 
 US 06.03.01
-As an experimenter, I want to be warned about geo-location trials.
+As an experimenter, I want to be warned about geo-location trials. A warning should show the experimenter that the Geo-location is being used for the trial. When adding the trial, there will be warning in red font letters "Geo-location is being recorded and submitted".  
 
 US 06.04.01
-As an experimenter, I want to see a map of geo-locations of a geo-location enabled expirement.
+As an experimenter, I want to see a map of geo-locations of a geo-location enabled experiment. The experimenter can keep track on all the locations that was submitted in the experiment. 
 
