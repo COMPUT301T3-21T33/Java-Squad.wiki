@@ -46,13 +46,13 @@ As an experimenter or owner, I want to browse questions and replies about an exp
 **QR Codes**
 
 US 03.01.01
-As an experimenter, I want to be able to generate QR codes that I can print for a specific experiment and the trial result (for instance PASS for a binomial trial I subscribed to). 
+As an experimenter, I want to be able to generate QR codes that I can print for a specific experiment and the trial result (for instance PASS for a binomial trial I subscribed to). It is convenient to create a QR for the experimenter to access the experiment and also the results for the trial.  
 
 US 03.02.01
-As an experimenter, I want to be able scan QR codes to indicate success or failure, or increment counts for trials I subscribed to.
+As an experimenter, I want to be able scan QR codes to indicate success or failure, or increment counts for trials I subscribed to. Scanning QR codes would let the experimenter know if the trial was either success for fail and/or add to the count trial. 
 
 US 03.03.01
-As an experimenter, I want to be able to register an arbitrary bar code (such as one off of your favourite book) to act a specific experiment result for a trial.
+As an experimenter, I want to be able to register an arbitrary bar code (such as one off of your favourite book) to act a specific experiment result for a trial. Creating the arbitrary bar code would allow the experimenter to access that specific trial to keep record of the results of that trial. 
 
 **User profile**
 
