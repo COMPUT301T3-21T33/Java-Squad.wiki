@@ -3,6 +3,7 @@
 | order | work item type | title | rationale | state | story points | risk | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Content Cell  | Content Cell  |Content Cell  | Content Cell  |Content Cell  | Content Cell  |Content Cell  |
+| Description||
 | Content Cell  | Content Cell  |Content Cell  | Content Cell  |Content Cell  | Content Cell  |Content Cell  |
 ### User story rationale
  
