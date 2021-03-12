@@ -1,10 +1,9 @@
 ### Backlog
 [[https://github.com/COMPUT301T3-21T33/Java-Squad/blob/main/doc/backlog.png|alt=octocat]]
-| order | work item type | title | rationale | state | story points | risk | 
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  |Content Cell  | Content Cell  |Content Cell  | Content Cell  |Content Cell  |
-| Description||
-| Content Cell  | Content Cell  |Content Cell  | Content Cell  |Content Cell  | Content Cell  |Content Cell  |
+| User Story ID | title | rationale | state | story points | risk | 
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| 01.01.01 | Publish an experiment | Content Cell  | Active  | 3 | low |
+| Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
 ### User story rationale
  
 **Experiment**
