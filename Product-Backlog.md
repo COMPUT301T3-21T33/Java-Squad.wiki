@@ -1,9 +1,9 @@
 ### Backlog
 | User Story ID | Title | Rationale | State | Story points | Risk | Assigned |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |------------- |
-| 01.01.01 | Publish an experiment | As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials, so that other users can see the details of the experiments and the trails will be able to be added to the experiment.| Active  | 3 | low | Michael Harbidge|
-| 01.02.01 | Unpublish an experiment | As an owner, I want to unpublish an experiment, so all the information about the experiment, including its trials and statistics, will be deleted from the experiment lists.| Active  | 3 | low |
-| 01.03.01 | End an experiment | As an owner, I want to end an experiment, so users are not able to add more results. But results are available on the experiment page for viewing.| Active  | 7 | low |
+| 01.01.01 | Publish an experiment | As an owner, I want to publish an experiment with a description, a region, and a minimum number of trials, so that other users can see the details of the experiments and the trails will be able to be added to the experiment.| Active  | 3 | low | Michael Harbidge |
+| 01.02.01 | Unpublish an experiment | As an owner, I want to unpublish an experiment, so all the information about the experiment, including its trials and statistics, will be deleted from the experiment lists.| Active  | 3 | low | Michael Harbidge |
+| 01.03.01 | End an experiment | As an owner, I want to end an experiment, so users are not able to add more results. But results are available on the experiment page for viewing.| Active  | 7 | low | Michael Harbidge |
 | 01.04.01 | Subscribe to an experiment | As an owner or experimenter, I want to subscribe to an experiment to participate in it, so that the experimenter or the owner will be able to add trials to the experiment.| Active  | 5 | low |
 | 01.05.01 | Execute trials | As an experimenter, I want to be able to execute trials for an experiment and upload them to the experiment. And the trials will be uploaded for the owner for viewing.|  Active  | 3 | low |
 | 01.06.01 | Show histograms | As an owner or experimenter, I want to see histograms of the results of trials, so that the experimenters and owner are able to see the distribution of the experiment data.|  Active  | 3 | low |
