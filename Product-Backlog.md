@@ -1,6 +1,6 @@
 ### Backlog
 [[https://github.com/COMPUT301T3-21T33/Java-Squad/blob/main/doc/backlog.png|alt=octocat]]
-| User Story ID | title | rationale | state | story points | risk | 
+| User Story ID | Title | Rationale | State | Story points | Risk | 
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | 01.01.01 | Publish an experiment | Owners would be able to add experiments with the type of experiments, the description, the location, and also the minimum number of trails. So that other users can check out the details of the experiment later. | Active  | 3 | low |
 | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
