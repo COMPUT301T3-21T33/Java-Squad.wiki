@@ -40,7 +40,7 @@ Code and xml: User profile: Kyle
 * Tried to link experiments with database
 
 # Project Part 4
-## Release Planning
+## Work Distribution
 ### Questions, Databse design and UI design - Frieda 
 * Ask questions about an experiment
 * Reply to questions
