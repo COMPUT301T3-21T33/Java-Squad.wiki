@@ -20,7 +20,7 @@
 * [Product Backlog](https://github.com/COMPUT301T3-21T33/Java-Squad/wiki/Product-Backlog)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/COMPUT301T3-21T33/Java-Squad/wiki/User-Interface-Mockup)
 * [[Sprint Planning and Reviews| Sprint Planning and Reviews#Project Part 3]]
-### Project Part 3 Deliverables
+### Project Part 4 Deliverables
 
 * [Object Oriented Analysis](https://github.com/COMPUT301T3-21T33/Java-Squad/wiki/Object-Oriented-Analysis)
 * [Product Backlog](https://github.com/COMPUT301T3-21T33/Java-Squad/wiki/Product-Backlog)
