@@ -41,6 +41,33 @@ Code and xml: User profile: Kyle
 
 # Project Part 4
 ## Release Planning
+### Questions, Databse design and UI design - Frieda 
+* Ask questions about an experiment
+* Reply to questions
+* Browse questions
+* UI design
+* Database design
+
+### Location - Shiyao
+* Requirement for Geo-location
+* Add Geo-location if Required
+* Warning on Geo-location
+* Map of Geo-locations Experiment
+
+### Experiment - Xibing
+* Unpublish an experiment
+* End an experiment
+* Ignore results
+
+### Questions - Haipei 
+* Ask questions about an experiment
+* Reply to questions
+* Browse questions
+
+### QR Code - Michael/Kyle 
+* Generate QR Code
+* Scan QR Code
+* Register a Bar Code
 
 ## Meetings
 ### Mar 25
@@ -63,6 +90,7 @@ Code and xml: User profile: Kyle
 ### April 6
 * Added marker to the map
 * Unpublishing experiments and ignoring certain results completed
+* New UI design finished
 
 ### April 7
 * Merged Geo-location branch
