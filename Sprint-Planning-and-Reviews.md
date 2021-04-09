@@ -16,25 +16,28 @@ Code and xml: User profile: Kyle
 * Resolved merge conflicts
 
 ### Mar 18
-* 
+* Fixed bugs in execute-trial classes and show add trial fragments
+* Finished View statistic 
 
 ### Mar 19
-* 
+* Setup database
 
 ### Mar 20
-* 
+* Linked user account to database ensuring each user account is unique
 
 ### Mar 22
-* 
+* Linked Searching classes with database
+* Fixed more bugs in executing-trial classes
 
 ### Mar 23
-* 
+* Merged the updated branches to test-branch
 
 ### Mar 24
-* 
+* Resolved merge conflict
 
 ### Mar 25
-* 
+* Linked experiments with database
+* Tried to link experiments with database
 
 # Project Part 4
 ## Release Planning
@@ -44,18 +47,27 @@ Code and xml: User profile: Kyle
 * Split the workload
 
 ### Mar 29
-*
+* weekly updates
 
 ### April 1
-*
+* Refined database design
 
 ### April 3
-*
+* Finished Question user stories and demo
+* Debug ignoring results 
+
 ### April 5
-*
+* Merged Question branch
+* Showed map demo to the team
+
 ### April 6
-*
+* Added marker to the map
+* Unpublishing experiments and ignoring certain results completed
+
 ### April 7
-*
+* Merged Geo-location branch
+* Fixed bugs for show owned experiments
+
 ### April 8
-*
+* Sent trials attributes to the database
+* Discuss problems on QRcode and Barcode
